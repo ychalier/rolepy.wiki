@@ -57,6 +57,6 @@ Probably the hardest (and most innovative) part of the game. Unlike terrain, lor
 
 For instance, quests may follow simple schemes where components are randomly determined regarding the lore. For instance, see [this](//donjon.bin.sh/fantasy/adventure/).
 
-## 3. Textures
+# 3. Textures
 
 An original 32*32 tileset would be great to create, to reinforce the game personnality and avoid copyright infringements.
