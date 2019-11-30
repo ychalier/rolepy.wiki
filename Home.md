@@ -5,4 +5,5 @@ RolePy is a role play game (RPG) based on the procedural generation of the logic
 You might want to checkout:
 
  - the [Roadmap](https://github.com/ychalier/rolepy/wiki/Roadmap)
+ - the [Changelog](https://github.com/ychalier/rolepy/wiki/Changelog)
  - the [Documentation](https://rolepy.readthedocs.io/en/latest/)
