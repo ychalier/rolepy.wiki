@@ -1,6 +1,7 @@
 ## Contents
 
  - [Roadmap](https://github.com/ychalier/rolepy/wiki/Roadmap)
+ - [Changelog](https://github.com/ychalier/rolepy/wiki/Changelog)
 
 ## External links
 
